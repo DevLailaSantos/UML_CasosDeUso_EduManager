@@ -1,0 +1,215 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="GdhWqYqZNyg9Jc_W9Chu">
+    <mxGraphModel dx="1696" dy="1373" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" plantUmlData="{&#xa;  &quot;data&quot;: &quot;@startuml EduManager_CasosDeUso\nleft to right direction\nskinparam packageStyle rectangle\nskinparam shadowing false\n\n&#39; Definição dos Atores\nactor \&quot;Administrador\&quot; as Admin\nactor \&quot;Professor\&quot; as Prof\nactor \&quot;Aluno\&quot; as Aluno\n\n&#39; Fronteira do Sistema\nrectangle \&quot;Sistema EduManager\&quot; {\n\n  &#39; Caso de Uso Base (Autenticação)\n  usecase \&quot;UC01 - Realizar Login\&quot; as UC01\n\n  &#39; Casos de Uso do Administrador\n  usecase \&quot;UC02 - Gerenciar Usuários\\n(Alunos e Professores)\&quot; as UC02\n  usecase \&quot;UC03 - Gerenciar Disciplinas\\ne Turmas\&quot; as UC03\n  usecase \&quot;UC04 - Emitir Documentos\\nEscolares\&quot; as UC04\n\n  &#39; Casos de Uso do Professor\n  usecase \&quot;UC05 - Lançar Notas\&quot; as UC05\n  usecase \&quot;UC06 - Registrar Frequência\&quot; as UC06\n  usecase \&quot;UC07 - Disponibilizar Material\\nDidático\&quot; as UC07\n\n  &#39; Casos de Uso do Aluno\n  usecase \&quot;UC08 - Consultar Boletim\\n(Notas e Faltas)\&quot; as UC08\n  usecase \&quot;UC09 - Exportar Boletim\\nem PDF\&quot; as UC09\n  usecase \&quot;UC10 - Visualizar Grade\\nHorária\&quot; as UC10\n  usecase \&quot;UC11 - Solicitar Declaração\\nde Matrícula\&quot; as UC11\n  usecase \&quot;UC12 - Baixar Material\\nDidático\&quot; as UC12\n\n  &#39; Relacionamentos de Inclusão (Obrigatórios)\n  UC02 ..&gt; UC01 : &lt;&lt;include&gt;&gt;\n  UC03 ..&gt; UC01 : &lt;&lt;include&gt;&gt;\n  UC04 ..&gt; UC01 : &lt;&lt;include&gt;&gt;\n  UC05 ..&gt; UC01 : &lt;&lt;include&gt;&gt;\n  UC06 ..&gt; UC01 : &lt;&lt;include&gt;&gt;\n  UC07 ..&gt; UC01 : &lt;&lt;include&gt;&gt;\n  UC08 ..&gt; UC01 : &lt;&lt;include&gt;&gt;\n  UC10 ..&gt; UC01 : &lt;&lt;include&gt;&gt;\n  UC11 ..&gt; UC01 : &lt;&lt;include&gt;&gt;\n  UC12 ..&gt; UC01 : &lt;&lt;include&gt;&gt;\n\n  &#39; Relacionamento de Extensão (Opcional)\n  UC09 ..&gt; UC08 : &lt;&lt;extend&gt;&gt;\n}\n\n&#39; Associações dos Atores\nAdmin -- UC02\nAdmin -- UC03\nAdmin -- UC04\n\nProf -- UC05\nProf -- UC06\nProf -- UC07\n\nAluno -- UC08\nAluno -- UC10\nAluno -- UC11\nAluno -- UC12\n\n@enduml&quot;,&#xa;  &quot;config&quot;: null&#xa;}" id="Ng-vygJyviHoOWtz2FUH-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Sistema EduManager" plantUmlId="rect_0" plantUmlBaseStyle="swimlane;collapsible=0;startSize=26;fillColor=none;swimlaneFillColor=none;strokeColor=#181818;fontColor=#000000;fontSize=13;fontStyle=1;whiteSpace=wrap;shadow=0;" plantUmlBaseValue="Sistema EduManager" id="Ng-vygJyviHoOWtz2FUH-2">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-1" style="swimlane;collapsible=0;startSize=26;fillColor=none;swimlaneFillColor=none;strokeColor=#181818;fontColor=#000000;fontSize=13;fontStyle=1;whiteSpace=wrap;shadow=0;" vertex="1">
+            <mxGeometry height="891" width="970" x="223.74" y="190" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="UC02 - Gerenciar Usuários&lt;br&gt;(Alunos e Professores)" plantUmlId="uc_1" plantUmlBaseStyle="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="UC02 - Gerenciar Usuários&lt;br&gt;(Alunos e Professores)" id="Ng-vygJyviHoOWtz2FUH-3">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-2" style="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="54" width="248" x="28" y="35" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="UC03 - Gerenciar Disciplinas&lt;br&gt;e Turmas" plantUmlId="uc_2" plantUmlBaseStyle="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="UC03 - Gerenciar Disciplinas&lt;br&gt;e Turmas" id="Ng-vygJyviHoOWtz2FUH-4">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-2" style="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="57" width="261" x="21.5" y="124" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="UC04 - Emitir Documentos&lt;br&gt;Escolares" plantUmlId="uc_3" plantUmlBaseStyle="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="UC04 - Emitir Documentos&lt;br&gt;Escolares" id="Ng-vygJyviHoOWtz2FUH-5">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-2" style="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="55" width="251" x="26.5" y="216" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="UC05 - Lançar Notas" plantUmlId="uc_4" plantUmlBaseStyle="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="UC05 - Lançar Notas" id="Ng-vygJyviHoOWtz2FUH-6">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-2" style="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="39" width="170" x="67" y="306" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="UC06 - Registrar Frequência" plantUmlId="uc_5" plantUmlBaseStyle="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="UC06 - Registrar Frequência" id="Ng-vygJyviHoOWtz2FUH-7">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-2" style="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="48" width="217" x="43.5" y="380" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="UC07 - Disponibilizar Material&lt;br&gt;Didático" plantUmlId="uc_6" plantUmlBaseStyle="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="UC07 - Disponibilizar Material&lt;br&gt;Didático" id="Ng-vygJyviHoOWtz2FUH-8">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-2" style="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="59" width="272" x="16" y="463" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="UC10 - Visualizar Grade&lt;br&gt;Horária" plantUmlId="uc_7" plantUmlBaseStyle="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="UC10 - Visualizar Grade&lt;br&gt;Horária" id="Ng-vygJyviHoOWtz2FUH-9">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-2" style="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="52" width="238" x="33" y="557" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="UC11 - Solicitar Declaração&lt;br&gt;de Matrícula" plantUmlId="uc_8" plantUmlBaseStyle="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="UC11 - Solicitar Declaração&lt;br&gt;de Matrícula" id="Ng-vygJyviHoOWtz2FUH-10">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-2" style="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="56" width="258" x="23" y="644" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="UC09 - Exportar Boletim&lt;br&gt;em PDF" plantUmlId="uc_9" plantUmlBaseStyle="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="UC09 - Exportar Boletim&lt;br&gt;em PDF" id="Ng-vygJyviHoOWtz2FUH-11">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-2" style="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="53" width="242" x="31" y="735" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="UC12 - Baixar Material&lt;br&gt;Didático" plantUmlId="uc_10" plantUmlBaseStyle="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="UC12 - Baixar Material&lt;br&gt;Didático" id="Ng-vygJyviHoOWtz2FUH-12">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-2" style="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="52" width="234" x="35" y="823" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="UC08 - Consultar Boletim&lt;br&gt;(Notas e Faltas)" plantUmlId="uc_11" plantUmlBaseStyle="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="UC08 - Consultar Boletim&lt;br&gt;(Notas e Faltas)" id="Ng-vygJyviHoOWtz2FUH-13">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-2" style="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="54" width="245" x="407" y="428" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="UC01 - Realizar Login" plantUmlId="uc_12" plantUmlBaseStyle="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="UC01 - Realizar Login" id="Ng-vygJyviHoOWtz2FUH-14">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-2" style="ellipse;html=1;fillColor=#F1F1F1;strokeColor=#181818;whiteSpace=wrap;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="41" width="180" x="774" y="434.5" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="«include»" plantUmlId="rel_19" plantUmlBaseStyle="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«include»" id="Ng-vygJyviHoOWtz2FUH-21">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-2" source="Ng-vygJyviHoOWtz2FUH-3" style="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-14">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="«include»" plantUmlId="rel_20" plantUmlBaseStyle="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«include»" id="Ng-vygJyviHoOWtz2FUH-22">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-2" source="Ng-vygJyviHoOWtz2FUH-4" style="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-14">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="«include»" plantUmlId="rel_21" plantUmlBaseStyle="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«include»" id="Ng-vygJyviHoOWtz2FUH-23">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-2" source="Ng-vygJyviHoOWtz2FUH-5" style="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-14">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="«include»" plantUmlId="rel_22" plantUmlBaseStyle="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«include»" id="Ng-vygJyviHoOWtz2FUH-24">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-2" source="Ng-vygJyviHoOWtz2FUH-6" style="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-14">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="«include»" plantUmlId="rel_23" plantUmlBaseStyle="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«include»" id="Ng-vygJyviHoOWtz2FUH-25">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-2" source="Ng-vygJyviHoOWtz2FUH-7" style="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-14">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="«include»" plantUmlId="rel_24" plantUmlBaseStyle="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«include»" id="Ng-vygJyviHoOWtz2FUH-26">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-2" source="Ng-vygJyviHoOWtz2FUH-8" style="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-14">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="«include»" plantUmlId="rel_26" plantUmlBaseStyle="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«include»" id="Ng-vygJyviHoOWtz2FUH-28">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-2" source="Ng-vygJyviHoOWtz2FUH-9" style="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-14">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="«include»" plantUmlId="rel_27" plantUmlBaseStyle="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«include»" id="Ng-vygJyviHoOWtz2FUH-29">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-2" source="Ng-vygJyviHoOWtz2FUH-10" style="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-14">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="«extend»" plantUmlId="rel_29" plantUmlBaseStyle="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«extend»" id="Ng-vygJyviHoOWtz2FUH-31">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-2" source="Ng-vygJyviHoOWtz2FUH-11" style="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-13">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="«include»" plantUmlId="rel_28" plantUmlBaseStyle="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«include»" id="Ng-vygJyviHoOWtz2FUH-30">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-2" source="Ng-vygJyviHoOWtz2FUH-12" style="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-14">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="«include»" plantUmlId="rel_25" plantUmlBaseStyle="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«include»" id="Ng-vygJyviHoOWtz2FUH-27">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-2" source="Ng-vygJyviHoOWtz2FUH-13" style="endArrow=open;dashed=1;dashPattern=7 7;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-14">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="actor_13" plantUmlBaseStyle="shape=umlActor;html=1;fillColor=#F1F1F1;strokeColor=#181818;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-15">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-1" style="shape=umlActor;html=1;fillColor=#F1F1F1;strokeColor=#181818;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="60" width="40" x="110" y="303" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Administrador" plantUmlId="actorlbl_14" plantUmlBaseStyle="text;html=1;align=center;verticalAlign=middle;spacingBottom=1;fontColor=#000000;fontSize=14;part=1;" plantUmlBaseValue="Administrador" id="Ng-vygJyviHoOWtz2FUH-16">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-15" style="text;html=1;align=center;verticalAlign=middle;spacingBottom=1;fontColor=#000000;fontSize=14;part=1;" vertex="1">
+            <mxGeometry height="17" width="101" x="-30.5" y="62" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="actor_15" plantUmlBaseStyle="shape=umlActor;html=1;fillColor=#F1F1F1;strokeColor=#181818;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-17">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-1" style="shape=umlActor;html=1;fillColor=#F1F1F1;strokeColor=#181818;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="60" width="40" x="110" y="558" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Professor" plantUmlId="actorlbl_16" plantUmlBaseStyle="text;html=1;align=center;verticalAlign=middle;spacingBottom=1;fontColor=#000000;fontSize=14;part=1;" plantUmlBaseValue="Professor" id="Ng-vygJyviHoOWtz2FUH-18">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-17" style="text;html=1;align=center;verticalAlign=middle;spacingBottom=1;fontColor=#000000;fontSize=14;part=1;" vertex="1">
+            <mxGeometry height="17" width="69" x="-14.5" y="62" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="actor_17" plantUmlBaseStyle="shape=umlActor;html=1;fillColor=#F1F1F1;strokeColor=#181818;fontColor=#000000;fontSize=14;shadow=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-19">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-1" style="shape=umlActor;html=1;fillColor=#F1F1F1;strokeColor=#181818;fontColor=#000000;fontSize=14;shadow=0;" vertex="1">
+            <mxGeometry height="60" width="40" x="110" y="790" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Aluno" plantUmlId="actorlbl_18" plantUmlBaseStyle="text;html=1;align=center;verticalAlign=middle;spacingBottom=1;fontColor=#000000;fontSize=14;part=1;" plantUmlBaseValue="Aluno" id="Ng-vygJyviHoOWtz2FUH-20">
+          <mxCell parent="Ng-vygJyviHoOWtz2FUH-19" style="text;html=1;align=center;verticalAlign=middle;spacingBottom=1;fontColor=#000000;fontSize=14;part=1;" vertex="1">
+            <mxGeometry height="17" width="46" x="-3" y="62" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="rel_30" plantUmlBaseStyle="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-32">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-1" source="Ng-vygJyviHoOWtz2FUH-15" style="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-3">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="rel_31" plantUmlBaseStyle="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-33">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-1" source="Ng-vygJyviHoOWtz2FUH-15" style="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-4">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="rel_32" plantUmlBaseStyle="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;exitX=0.5;exitY=1.37;exitPerimeter=0;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-34">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-1" source="Ng-vygJyviHoOWtz2FUH-15" style="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;exitX=0.5;exitY=1.37;exitPerimeter=0;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-5">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="rel_33" plantUmlBaseStyle="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-35">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-1" source="Ng-vygJyviHoOWtz2FUH-17" style="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-6">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="rel_34" plantUmlBaseStyle="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-36">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-1" source="Ng-vygJyviHoOWtz2FUH-17" style="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-7">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="rel_35" plantUmlBaseStyle="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;exitX=0.5;exitY=1.37;exitPerimeter=0;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-37">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-1" source="Ng-vygJyviHoOWtz2FUH-17" style="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;exitX=0.5;exitY=1.37;exitPerimeter=0;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-8">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="rel_36" plantUmlBaseStyle="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-38">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-1" source="Ng-vygJyviHoOWtz2FUH-19" style="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-13">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="rel_37" plantUmlBaseStyle="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-39">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-1" source="Ng-vygJyviHoOWtz2FUH-19" style="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-9">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="rel_38" plantUmlBaseStyle="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-40">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-1" source="Ng-vygJyviHoOWtz2FUH-19" style="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-10">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="rel_39" plantUmlBaseStyle="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;exitX=0.5;exitY=1.37;exitPerimeter=0;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="Ng-vygJyviHoOWtz2FUH-41">
+          <mxCell edge="1" parent="Ng-vygJyviHoOWtz2FUH-1" source="Ng-vygJyviHoOWtz2FUH-19" style="endArrow=none;strokeColor=#181818;fontColor=#000000;fontSize=13;edgeStyle=none;rounded=0;html=1;exitX=0.5;exitY=1.37;exitPerimeter=0;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Ng-vygJyviHoOWtz2FUH-12">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
